@@ -1,15 +1,15 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "notes": "Instalador oficial do OIOM. Baixe só por aqui ou por oiom.app. Confira o SHA256SUMS.txt.",
-  "pub_date": "2026-12-18T00:45:38.792Z",
+  "pub_date": "2026-12-28T20:35:07.786Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVVzME5wSm1vSDdjeGlMWHpuUFd6R3BUa0prRkd6LzRhdmpuQ1RnMFJxb0ZtVkNIVGl4M0ZtN1V2Y3loOTRzQ0NGS05yVVRTclVWMVgxZXFOd2FmeFFhNkU4aW1MTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU0NzMzCWZpbGU6T0lPTV8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKVzRtbW5zUExmRjJIRU5QRWlvbXowcHowcS9ubUc3RFFHaWNRcEc5WWFoQnppR3E2TzNVZE5xRC9nK1ZGblNxMWpTbFRVcktsU0cvYkI1cXZJWEJqQVE9PQo=",
-      "url": "https://github.com/useudo/udo-releases/releases/download/v0.8.0/OIOM_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVVzME5wSm1vSDZncDJjVG1KSGgvMjVocFkrWEJlQVd1U3JvSS9mS2kweThIeEk0SVY5UjJjcXRVdDZualBVOFNrejlhVWw2Z3BQRng3aWRicktmTzkyQmFMU2FzeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg5ODgxCWZpbGU6T0lPTV8wLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjEKSW5LYmdnUG9FRVp0aXArTWptT2JTQXRERFhSMlN4K1lJczFtYVg2dExVQ2FaaStoY2JTdnh6S3g1cUg4VlgzV0ViSTUyOWtDbjFFaHR6bjdhR2t4Q1E9PQo=",
+      "url": "https://github.com/useudo/udo-releases/releases/download/v0.8.1/OIOM_0.8.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVVzME5wSm1vSDdjeGlMWHpuUFd6R3BUa0prRkd6LzRhdmpuQ1RnMFJxb0ZtVkNIVGl4M0ZtN1V2Y3loOTRzQ0NGS05yVVRTclVWMVgxZXFOd2FmeFFhNkU4aW1MTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU0NzMzCWZpbGU6T0lPTV8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKVzRtbW5zUExmRjJIRU5QRWlvbXowcHowcS9ubUc3RFFHaWNRcEc5WWFoQnppR3E2TzNVZE5xRC9nK1ZGblNxMWpTbFRVcktsU0cvYkI1cXZJWEJqQVE9PQo=",
-      "url": "https://github.com/useudo/udo-releases/releases/download/v0.8.0/OIOM_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVVzME5wSm1vSDZncDJjVG1KSGgvMjVocFkrWEJlQVd1U3JvSS9mS2kweThIeEk0SVY5UjJjcXRVdDZualBVOFNrejlhVWw2Z3BQRng3aWRicktmTzkyQmFMU2FzeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg5ODgxCWZpbGU6T0lPTV8wLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjEKSW5LYmdnUG9FRVp0aXArTWptT2JTQXRERFhSMlN4K1lJczFtYVg2dExVQ2FaaStoY2JTdnh6S3g1cUg4VlgzV0ViSTUyOWtDbjFFaHR6bjdhR2t4Q1E9PQo=",
+      "url": "https://github.com/useudo/udo-releases/releases/download/v0.8.1/OIOM_0.8.1_x64-setup.exe"
     }
   }
 }
